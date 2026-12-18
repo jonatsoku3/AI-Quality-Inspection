@@ -1,0 +1,6 @@
+-r requirements.txt
+opencv-python-headless>=4.9
+sahi>=0.11.18
+ultralytics>=8.3
+torch>=2.3
+torchvision>=0.18
