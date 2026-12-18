@@ -66,4 +66,4 @@ This repository is a portfolio snapshot. The [Laravel framework](https://github.
 
 ---
 
-[← jonatsoku3](https://github.com/jonatsoku3) &nbsp; · &nbsp; **02 / 04** &nbsp; · &nbsp; [Next project — WatchTogether →](https://github.com/jonatsoku3/youtubeplue)
+[← jonatsoku3](https://github.com/jonatsoku3) &nbsp; · &nbsp; **02 / 06** &nbsp; · &nbsp; [Next project — WatchTogether →](https://github.com/jonatsoku3/youtubeplue)
