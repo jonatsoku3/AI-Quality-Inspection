@@ -1,4 +1,4 @@
-# ![AI Quality Inspection](docs/neon/cover.svg)
+# ![AI Quality Inspection](docs/neon/cover.svg?v=cinema1)
 
 [Inspection engine](ai-service/app/engine.py) · [API tests](tests/Feature/InspectionTest.php) · [Model setup](docs/production-inspection.md)
 
